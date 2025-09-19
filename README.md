@@ -2,7 +2,7 @@
 
 **`Estudante de ADS`**
 
-Me chamo Cauã Machado, tenho 18 anos e sou natural de Mogi Guaçu, São Paulo. Concluí o ensino médio na ETEC, com o curso técnico integrado em Desenvolvimento de Sistemas. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FATEC. Sou apaixonado por tecnologia e busco sempre aprimorar meus conhecimentos na área de desenvolvimento de software.
+Me chamo Cauã Machado, tenho 18 anos e sou de Mogi Guaçu, São Paulo. Concluí o ensino médio na ETEC, com o curso técnico integrado em Desenvolvimento de Sistemas. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FATEC. Possuo forte interesse pela área de tecnologia e busco sempre aprimorar meus conhecimentos na área de desenvolvimento de software.
 
 
 
